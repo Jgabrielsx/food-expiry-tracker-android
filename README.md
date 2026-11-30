@@ -54,8 +54,3 @@ Projeto desenvolvido individualmente para praticar desenvolvimento Android: pers
 - Compartilhar a lista com outras pessoas da casa
 - Categorias de produtos (geladeira, despensa, congelador)
 - Sugestão de receitas para itens perto de vencer
-
-## 👤 Autor
-
-João Gabriel Sousa e Silva  
-Estudante de Análise e Desenvolvimento de Sistemas, Unifor
